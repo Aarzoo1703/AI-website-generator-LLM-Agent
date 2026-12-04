@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarzoo Garg — Software Development Engineer II</title>
+  <meta name="description" content="Portfolio of Aarzoo Garg, Software Development Engineer II specialising in backend systems, distributed architecture and AI integrations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="brand-mark">AG</span><span>Aarzoo Garg</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a class="nav-resume" href="resume.pdf" download>Resume <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Available for meaningful challenges</p>
+        <h1>Building the systems<br /><em>behind what’s next.</em></h1>
+        <p class="hero-description">I’m Aarzoo Garg, a Software Development Engineer II focused on designing resilient backend systems, distributed services, and intelligent product experiences.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#contact">Let’s work together <span>→</span></a><a class="text-link" href="https://github.com" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a></div>
+        <div class="hero-meta"><span>Based in India</span><span class="meta-line"></span><span>3.5+ years building at scale</span></div>
+      </div>
+      <div class="hero-art reveal delay-one">
+        <div class="orbit orbit-large"></div><div class="orbit orbit-small"></div>
+        <div class="code-card"><div class="code-top"><span></span><span></span><span></span><small>system.java</small></div><pre><code><i>class</i> <b>ReliableSystem</b> {
+
+  <i>private final</i> Queue&lt;Event&gt; events;
+  <i>private final</i> Cache&lt;String, Data&gt; cache;
+
+  <strong>@Resilient</strong>
+  <i>public</i> Result process(Request req) {
+    <b>return</b> pipeline.execute(req);
+  }
+}</code></pre></div>
+        <div class="floating-chip chip-one"><span class="chip-icon">⌁</span> Event-driven</div><div class="floating-chip chip-two"><span class="chip-icon">✦</span> AI-powered</div>
+      </div>
+    </section>
+
+    <section id="about" class="section-shell about section-pad">
+      <div class="section-label">01 / About</div><div class="about-content"><h2>Turning complex problems<br /><span>into elegant solutions.</span></h2><div class="about-grid"><p>I’m a backend engineer who enjoys working at the intersection of robust architecture and thoughtful product thinking. My day-to-day involves designing APIs, orchestrating distributed services, and making systems faster, safer, and easier to evolve.</p><p>Recently, I’ve been exploring how LLMs can make software more intuitive — from intelligent workflows to developer tools that feel genuinely useful.</p></div><div class="stats"><div><strong>3.5<span>+</span></strong><small>Years experience</small></div><div><strong>20<span>+</span></strong><small>Systems shipped</small></div><div><strong>99.9<span>%</span></strong><small>Reliability mindset</small></div></div></div>
+    </section>
+
+    <section id="experience" class="section-shell section-pad experience"><div class="section-label">02 / Experience</div><div class="experience-list">
+      <article class="experience-item featured"><div class="experience-date">2024 — Present</div><div class="experience-main"><div class="company-row"><h3>Handpickd</h3><span class="current-tag">Current</span></div><p class="role">Software Development Engineer II</p><p>Building scalable backend systems for a modern commerce experience. Leading service design, event-driven workflows, and intelligent integrations that turn complex operations into simple customer journeys.</p><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>AI / LLM</span></div></div></article>
+      <article class="experience-item"><div class="experience-date">2022 — 2024</div><div class="experience-main"><h3>UKG</h3><p class="role">Software Development Engineer</p><p>Engineered reliable microservices for enterprise workforce products, with a focus on API performance, asynchronous processing, and production-grade observability.</p><div class="tag-list"><span>Microservices</span><span>REST APIs</span><span>RabbitMQ</span><span>AWS</span></div></div></article>
+      <article class="experience-item"><div class="experience-date">2021 — 2022</div><div class="experience-main"><h3>Maropost</h3><p class="role">Software Engineer</p><p>Developed backend features for high-volume marketing automation platforms and helped evolve services toward cleaner, more maintainable architecture.</p><div class="tag-list"><span>Java</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div></div></article>
+    </div></section>
+
+    <section id="projects" class="section-shell section-pad projects"><div class="section-label">03 / Selected work</div><div class="projects-heading"><h2>Things I’ve helped<br /><span>bring to life.</span></h2><p>A few snapshots of the problems I like solving — thoughtfully, reliably, and with room to grow.</p></div><div class="project-grid"><article class="project-card project-featured"><div class="project-number">01</div><div><p class="project-type">Platform architecture</p><h3>Event-driven commerce platform</h3><p>Designed a resilient, asynchronous order workflow using Kafka and microservices, reducing coupling across core business domains.</p><div class="tag-list"><span>Kafka</span><span>Spring Boot</span><span>PostgreSQL</span></div></div><span class="project-arrow">↗</span></article><article class="project-card"><div class="project-number">02</div><div><p class="project-type">AI integration</p><h3>LLM-powered workflow assistant</h3><p>Created a contextual assistant layer with OpenAI and Claude to automate repetitive operational decisions.</p><div class="tag-list"><span>OpenAI</span><span>Claude</span><span>REST</span></div></div><span class="project-arrow">↗</span></article><article class="project-card"><div class="project-number">03</div><div><p class="project-type">Performance</p><h3>Distributed caching layer</h3><p>Improved high-traffic API response times through cache strategy, invalidation design, and measurable observability.</p><div class="tag-list"><span>Redis</span><span>AWS</span><span>Docker</span></div></div><span class="project-arrow">↗</span></article></div></section>
+
+    <section id="skills" class="section-shell section-pad skills"><div class="section-label">04 / Toolkit</div><div class="skills-layout"><h2>The tools I use to<br /><span>make ideas real.</span></h2><div class="skill-groups"><div class="skill-group"><h3>Backend & architecture</h3><div class="skill-pills"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>REST APIs</span><span>System Design</span></div></div><div class="skill-group"><h3>Data & messaging</h3><div class="skill-pills"><span>Kafka</span><span>RabbitMQ</span><span>Redis</span><span>PostgreSQL</span></div></div><div class="skill-group"><h3>Cloud & intelligence</h3><div class="skill-pills"><span>AWS</span><span>Docker</span><span>OpenAI</span><span>Claude</span><span>LLM integrations</span></div></div></div></div></section>
+
+    <section id="contact" class="contact section-shell section-pad"><div class="contact-inner"><div class="section-label">05 / Contact</div><h2>Have a hard problem?<br /><em>Let’s talk.</em></h2><p>I’m always open to conversations about backend engineering, ambitious products, and the systems that make them possible.</p><a class="email-link" href="mailto:aarzoo.garg@example.com">aarzoo.garg@example.com <span>↗</span></a><div class="contact-links"><a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com" target="_blank" rel="noreferrer">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a></div></div></section>
+  </main>
+  <footer class="footer section-shell"><span>© 2025 Aarzoo Garg</span><span>Designed & built with intention.</span><a href="#top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
