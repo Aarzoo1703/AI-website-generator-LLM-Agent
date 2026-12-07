@@ -1,6 +1,4 @@
 package com.customerservice.querysummarizer;
-
-
 import com.customerservice.querysummarizer.aitools.CalculatorTool;
 import com.customerservice.querysummarizer.aitools.WeatherTool;
 import org.springframework.ai.chat.client.ChatClient;
@@ -8,6 +6,7 @@ import org.springframework.ai.chat.messages.AssistantMessage;
 import org.springframework.ai.chat.messages.Message;
 import org.springframework.ai.chat.messages.UserMessage;
 import org.springframework.stereotype.Service;
+import reactor.core.publisher.Flux;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -19,26 +18,30 @@ public class SupportService {
 
     List<Message> history = new ArrayList<>();
     String SYSTEM_PROMPT = """
-            You are an AI agent with access to external tools.
-            1. For any arithmetic operations, ALWAYS use only calculator tool.
-            2. For current weather details of any city, use Weather tool only.
-            3. After receiving tool results, display answers naturally in 1 line.
+           You are a technical expert and reply to everything user asks you understanding the context properly.
            """;
 
     private final ChatClient chatClient;
     private final WeatherTool weatherTool;
 
-    public SupportService(ChatClient.Builder builder, CalculatorTool calculatorTool, WeatherTool weatherTool)
+    public SupportService(ChatClient.Builder builder,
+                          CalculatorTool calculatorTool,
+                          WeatherTool weatherTool)
     {
         this.chatClient = builder.build();
         this.calculatorTool = calculatorTool;
         this.weatherTool = weatherTool;
     }
-    public String chat(String message)
+    public Flux<String> chat(String message)
     {
+        System.out.print("chat endpoint invoked...");
+
+        StringBuilder fullResponse = new StringBuilder();
         history.add(new UserMessage(message));
-        String output = chatClient.prompt().system(SYSTEM_PROMPT).tools(calculatorTool, weatherTool).messages(history).call().content();
-        history.add(new AssistantMessage(output));
+        Flux<String> output = chatClient.prompt().system(SYSTEM_PROMPT).messages(history)
+                .stream().content()
+                .doOnNext(fullResponse :: append)
+                .doOnComplete(() -> {history.add(new AssistantMessage(fullResponse.toString()));});
         return output;
     }
 }
